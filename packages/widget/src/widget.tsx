@@ -48,7 +48,7 @@ export function OmniDeskWidget({
   const clientRef = useRef<AssemblyAIVoiceClient | null>(null);
   const transcriptContainerRef = useRef<HTMLDivElement | null>(null);
   const callStartTimeRef = useRef<number>(0);
-  const timerRef = useRef<NodeJS.Timeout | null>(null);
+  const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
   const timerStartRef = useRef<number>(0);
   const emailCapturedRef = useRef<boolean>(false);
   const bookingFinalizedRef = useRef<boolean>(false);
