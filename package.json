@@ -1,7 +1,16 @@
 {
-  "name": "next-app",
+  "name": "omni-desk",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
+  "homepage": "https://omni-desk-rho.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/toufiqfarhan0/omni-desk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/toufiqfarhan0/omni-desk/issues"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

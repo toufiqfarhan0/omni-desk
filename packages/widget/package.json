@@ -35,6 +35,7 @@
   "scripts": {
     "build": "tsup",
     "dev": "tsup --watch",
+    "test": "node --test test/exports.test.mjs",
     "typecheck": "tsc --noEmit",
     "prepublishOnly": "tsup"
   },
@@ -49,6 +50,15 @@
   ],
   "author": "Toufiq Farhan",
   "license": "MIT",
+  "homepage": "https://omni-desk-rho.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/toufiqfarhan0/omni-desk.git",
+    "directory": "packages/widget"
+  },
+  "bugs": {
+    "url": "https://github.com/toufiqfarhan0/omni-desk/issues"
+  },
   "peerDependencies": {
     "react": ">=18.0.0",
     "react-dom": ">=18.0.0"
